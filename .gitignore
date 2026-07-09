@@ -62,6 +62,3 @@ logs/
 fix_profiles.php
 *.bak
 *.tmp
-
-# Composer
-composer.lock

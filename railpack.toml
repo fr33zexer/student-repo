@@ -1,0 +1,14 @@
+[php]
+extensions = [
+    "gd",
+    "ctype",
+    "curl",
+    "dom",
+    "fileinfo",
+    "mbstring",
+    "openssl",
+    "pdo",
+    "session",
+    "tokenizer",
+    "xml"
+]
