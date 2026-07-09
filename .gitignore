@@ -1,67 +1,29 @@
-# Laravel & Framework
-/vendor
-/node_modules
-/public/build
-/public/hot
-/public/storage
-/storage/app/public
-/storage/framework/cache
-/storage/framework/sessions
-/storage/framework/views
-/storage/logs
-/storage/*.key
-/storage/pail
-/bootstrap/cache
-.phpunit.result.cache
-.phpunit.cache
-
-# Environment
+*.log
+.DS_Store
 .env
 .env.backup
 .env.local
 .env.production
 .env.*.local
-
-# IDE & Editor
-.idea/
-.vscode/
-.zed/
-.fleet/
-.nova/
-/.phpactor.json
-*.swp
-*.swo
-*.swn
-*~
-*.sublime-project
-*.sublime-workspace
-*.iml
-
-# OS Files
-.DS_Store
-.AppleDouble
-.LSOverride
-Thumbs.db
-
-# Database (PENTING: jangan commit database dumps)
-*.sqlite
-*.sqlite-shm
-*.sqlite-wal
-*.sql
-
-# Build & Cache
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
 /auth.json
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
 Homestead.json
 Homestead.yaml
-
-# Logs
-*.log
-logs/
-
-# Project Specific
-fix_profiles.php
-*.bak
-*.tmp
+Thumbs.db
 
 # Deployment Platforms
 # Railway (no longer used)
@@ -73,8 +35,48 @@ nixpacks.toml
 .vercel
 .vercel/output
 
-# Vercel specific
-vercel.json
-postdeploy.sh
-.vercel
-.vercel/output
+# Database files
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sql
+
+# IDE and OS files
+.idea/
+.vscode/
+.zed/
+.fleet/
+.nova/
+/*.swp
+/*.swo
+/*.swn
+*~
+*.sublime-project
+*.sublime-workspace
+*.iml
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Build and Cache
+/auth.json
+Homestead.json
+Homestead.yaml
+
+# Logs
+logs/
+
+# Project Specific
+fix_profiles.php
+*.bak
+*.tmp
+
+# Laravel
+/bootstrap/cache/*
+!.gitkeep
+/storage/app/public/
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/views/
+/storage/logs/*
