@@ -1,9 +1,0 @@
-{
-  "builder": "railpack",
-  "buildCommand": "composer install --optimize-autoloader && npm ci && npm run build",
-  "startCommand": "/start-container.sh",
-  "env": {
-    "PORT": "8080",
-    "APP_ENV": "production"
-  }
-}

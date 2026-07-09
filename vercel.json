@@ -1,0 +1,13 @@
+{
+  "framework": "laravel",
+  "buildCommand": "composer install && npm ci && npm run build && php artisan config:cache && php artisan route:cache",
+  "outputDirectory": "public",
+  "env": {
+    "APP_ENV": "production"
+  },
+  "functions": {
+    "public/index.php": {
+      "runtime": "php-8.2"
+    }
+  }
+}

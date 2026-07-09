@@ -62,3 +62,13 @@ logs/
 fix_profiles.php
 *.bak
 *.tmp
+
+# Deployment Platforms
+# Railway (no longer used)
+railpack.toml
+nixpacks.toml
+.railwayapp.json
+
+# Vercel
+.vercel
+.vercel/output
