@@ -26,9 +26,9 @@ Homestead.yaml
 Thumbs.db
 
 # Deployment Platforms
-# Railway (no longer used)
+Railway (use railpack.toml for deployment)
 railpack.toml
-nixpacks.toml
+.nixpacksrc.json
 .railwayapp.json
 
 # Vercel
