@@ -72,3 +72,9 @@ nixpacks.toml
 # Vercel
 .vercel
 .vercel/output
+
+# Vercel specific
+vercel.json
+postdeploy.sh
+.vercel
+.vercel/output

@@ -1,13 +1,21 @@
 {
-  "framework": "laravel",
-  "buildCommand": "composer install && npm ci && npm run build && php artisan config:cache && php artisan route:cache",
-  "outputDirectory": "public",
-  "env": {
-    "APP_ENV": "production"
-  },
-  "functions": {
-    "public/index.php": {
-      "runtime": "php-8.2"
+  "version": 2,
+  "builds": [
+    {
+      "src": "public/index.php",
+      "use": "@vercel/php"
+    },
+    {
+      "src": "public/**",
+      "headers": {
+        "Cache-Control": "public, max-age=31536000, immutable"
+      }
     }
-  }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/public/$1"
+    }
+  ]
 }
