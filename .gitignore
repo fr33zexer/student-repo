@@ -1,0 +1,67 @@
+# Laravel & Framework
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/app/public
+/storage/framework/cache
+/storage/framework/sessions
+/storage/framework/views
+/storage/logs
+/storage/*.key
+/storage/pail
+/bootstrap/cache
+.phpunit.result.cache
+.phpunit.cache
+
+# Environment
+.env
+.env.backup
+.env.local
+.env.production
+.env.*.local
+
+# IDE & Editor
+.idea/
+.vscode/
+.zed/
+.fleet/
+.nova/
+/.phpactor.json
+*.swp
+*.swo
+*.swn
+*~
+*.sublime-project
+*.sublime-workspace
+*.iml
+
+# OS Files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Database (PENTING: jangan commit database dumps)
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sql
+
+# Build & Cache
+/auth.json
+Homestead.json
+Homestead.yaml
+
+# Logs
+*.log
+logs/
+
+# Project Specific
+fix_profiles.php
+*.bak
+*.tmp
+
+# Composer
+composer.lock
